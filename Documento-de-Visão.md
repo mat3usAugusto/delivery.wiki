@@ -17,5 +17,27 @@ Este documento descreve os detalhes sobre as características do software de Del
 De forma como é feito o controle dos pedidos é uma forma "antiga" feita no papel, tornando assim mais trabalhoso no momento de registra um pedido, alem disso não tem um metodo para gerenciar os gastos nem os produtos em estoque, tudo é feito de uma forma rudimentar, forma essa que não é muito pratica 
 
 O projeto visa manter um controle melhor dos pedidos feitos atravez do delivery, um controle melhor nos gastos e tambem no pagamneto dos  funcionarios 
+| **O problema seria** | **A dificuldade de controlar os pedidos** |
+| --------------------- | -------------------------------------------------------------|
+| **que afeta** | Atendentes, cozinha, clientes e o dono do estabelecimento | 
+| **Cujo impacto é** | A perca de clientes, perca de pedidos |
+| **E uma boa solução seria** | O software deve apresentar uma pagina onde o cliente poderá fazer seus pedidos, além disso, ele deve informar o número de pedidos feitos e manter o controle de gastos |
+
+
+| **O problema seria** | **Aumento de gastos indevidos** |
+| --------------------- | -------------------------------|
+| **que afeta** | O dono do estabelecimento | 
+| **Cujo impacto é** | A perca no faturamento do estabelecimento |
+| **E uma boa solução seria** | O software deve apresentar uma pagina onde proprietário possa gerenciar seus gastos, tanto com produtos quanto no pagamento dos funcionários |
+
+# 2.3 Instrução de posição do produto
+
+| **Para** | **o dono da hamburgueria e seus clientes** |
+| --------------------- | ----------------------|
+| **que** | necessitam de uma ferramenta para o controle de pedidos e gastos do estabelecimento | 
+| **o(a)** | App de delivery é uma aplicação web |
+| **que** | faz o controle e informatiza a maneira de como são feitos os pedidos, e melhorar a gestão de gastos |
+|**diferente do**| método tradicional feito manualmente, no aplicativo, será feita de uma maneira rápida e intuitiva, tanto na forma de fazer os pedidos quanto no gerenciamento de gastos |
+|**nosso produto**| é um alternativa gratuita e funcional para o problema existente.|
 
 
