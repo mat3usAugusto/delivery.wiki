@@ -8,7 +8,7 @@ A Hamburgueria procura um software para atualizar sua forma de atendimento via d
 
 O software, a ser implementado, deve gerenciar os pedidos feitos no delivery, monitorar a quantidade de produtos em estoque, alem disso monitorar o controle de vendas feito no dia, controle de gastos na compra de produtos e pagamento dos funcionários 
 
-Software não irá incluir: formas de pagamento, imissão de nota fiscal, controle de status/estado de pedidos, rastreamento  de pedido
+Software não irá incluir: formas de pagamento, imissão de nota fiscal.
 ## 1.3 Visão Geral
 Este documento descreve os detalhes sobre as características do software de Delivery a ser desenvolvido, especificando os problemas que estimularam a criação dessa solução em software. O documento é dividido da seguinte maneira: inicialmente é especificado qual problema motivou o desenvolvimento da solução, em seguida as partes interessadas são descritas, e por fim todos os recursos, restrições e requisitos do produto são apresentados.
 
