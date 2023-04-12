@@ -30,7 +30,7 @@ O projeto visa manter um controle melhor dos pedidos feitos atravez do delivery,
 | **Cujo impacto é** | A perca no faturamento do estabelecimento |
 | **E uma boa solução seria** | O software deve apresentar uma pagina onde proprietário possa gerenciar seus gastos, tanto com produtos quanto no pagamento dos funcionários |
 
-# 2.3 Instrução de posição do produto
+## 2.3 Instrução de posição do produto
 
 | **Para** | **o dono da hamburgueria e seus clientes** |
 | --------------------- | ----------------------|
@@ -39,5 +39,15 @@ O projeto visa manter um controle melhor dos pedidos feitos atravez do delivery,
 | **que** | faz o controle e informatiza a maneira de como são feitos os pedidos, e melhorar a gestão de gastos |
 |**diferente do**| método tradicional feito manualmente, no aplicativo, será feita de uma maneira rápida e intuitiva, tanto na forma de fazer os pedidos quanto no gerenciamento de gastos |
 |**nosso produto**| é um alternativa gratuita e funcional para o problema existente.|
+# 3 Descrições da parte interessada e do usuário
+## 3.1 Resumo da parte interessada
+
+| **Nome** | **Discrição** | **Responsabilidade** |
+| --- | --- | --- |
+| **Equipe de desenvolvimento** | Alunos do Instituto Federal do Piauí Campus Angical da disciplina de Análise e Projeto de Sistemas | Desenvolver e Implementar o software. |
+| **Equipe de Gestão de Projeto** | Alunos do Instituto Federal do Piauí Campus Angical da disciplina de Análise e Projeto de Sistemas | Gerir o desenvolvimento do produto identificando o problema e apontando caminhos e soluções. |
+| **Clientes** | Hamburgueria Sr burguer | Disponibilizar informações sobre o seu ambiente de trabalho |
+
+## 3.2 Principais necessidades da parte interessada
 
 
