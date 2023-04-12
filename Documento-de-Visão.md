@@ -53,5 +53,12 @@ O projeto visa manter um controle melhor dos pedidos feitos atravez do delivery,
 | **Necessidade** | **Prioridade** | **Interesses** | **Solução atual** | **Solução proposta** |
 | --- | --- | --- | --- | --- |
 | Gerenciar os pedidos feitos através do delivery | Alta | Manter o controle de pedidos novos e pedidos que estão pronto a entrega | Método manual e ineficiente, utilizando caneta e papel para registra os pedidos| Exercer uma gerência mais eficiente na maneira de registra pedidos, através de um software mais eficiente que o sistema anterior |
+| Controle financeiro | Alta | Manter o controle de gastos mensal feito pelo estabelecimento | O controle é feito através de anotaçẽs feitas em um caderno | O software terá uma área propria para o controle de gastos, totalmente informatizada e de fácil uso sem muito trabalho |
+
+# 4 Visão geral do produto
+## 4.1 Perspectiva do Produto
+
+O sistema irá oferecer uma maneira informatizada e eficiente de controlar a entrada e saída de pedidos, por meio de uma página onde o dono irá ter o controle de todos os pedidos no dia.
+Além disso o sistema também irá fornecer uma área onde o gerente possa controla os gastos, produtos em estoque e pagamento de funcionários.  
 
 
